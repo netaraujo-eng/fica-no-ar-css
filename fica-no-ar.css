@@ -1564,3 +1564,13 @@ footer.js-footer a.social-icon svg.icon-inline {
 		height: auto !important;
 	}
 }
+
+/* Padronizacao de letras no rodape (primeira maiuscula, restante minuscula) */
+footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="wa.me"]):not([href*="whatsapp"]) {
+	display: inline-block !important;
+	text-transform: lowercase !important;
+}
+
+footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="wa.me"]):not([href*="whatsapp"])::first-letter {
+	text-transform: uppercase !important;
+}
