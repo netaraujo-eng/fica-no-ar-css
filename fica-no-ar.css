@@ -1604,3 +1604,32 @@ footer.js-footer a.social-icon svg.icon-inline {
 		justify-content: flex-start !important;
 	}
 }
+
+/* Tira o sublinhado e o tamanho de titulo do "Inicio" no celular */
+@media (max-width: 768px) {
+	footer.js-footer .js-accordion-private-container:first-child ul li:first-child {
+		padding: 0 !important;
+		margin-bottom: 14px !important;
+		border-bottom: none !important;
+		display: block !important;
+		width: 100% !important;
+	}
+
+	footer.js-footer .js-accordion-private-container:first-child ul li:first-child a {
+		font-size: 14px !important;
+		font-weight: 400 !important;
+		color: #ece5da !important;
+	}
+}
+
+/* Padroniza os itens do rodape em caixa baixa com inicial maiuscula */
+footer.js-footer .js-accordion-private-content a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="wa.me"]):not([href*="whatsapp"]),
+footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="wa.me"]):not([href*="whatsapp"]) {
+	display: inline-block !important;
+	text-transform: lowercase !important;
+}
+
+footer.js-footer .js-accordion-private-content a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="wa.me"]):not([href*="whatsapp"])::first-letter,
+footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="wa.me"]):not([href*="whatsapp"])::first-letter {
+	text-transform: uppercase !important;
+}
