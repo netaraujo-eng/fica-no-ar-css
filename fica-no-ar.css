@@ -1564,19 +1564,9 @@ footer.js-footer a.social-icon svg.icon-inline {
 		height: auto !important;
 	}
 }
-
-/* Padronizacao de letras no rodape (primeira maiuscula, restante minuscula) */
-footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="wa.me"]):not([href*="whatsapp"]) {
-	display: inline-block !important;
-	text-transform: lowercase !important;
-}
-
-footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="wa.me"]):not([href*="whatsapp"])::first-letter {
-	text-transform: uppercase !important;
-}
-
 /* Alinhamento do rodape no celular (tudo a esquerda + ajuste do Menu) */
 @media (max-width: 768px) {
+	footer.js-footer .js-accordion-private-container:first-child .js-accordion-private-toggle-mobile,
 	footer.js-footer .js-accordion-private-toggle-mobile {
 		display: flex !important;
 		justify-content: flex-start !important;
@@ -1598,14 +1588,19 @@ footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="
 		display: inline-block !important;
 	}
 
-	footer.js-footer .js-accordion-private-container:first-child .js-accordion-private-toggle-mobile > * {
+	footer.js-footer .js-accordion-private-toggle-mobile > * {
 		flex: 0 0 auto !important;
 		width: auto !important;
 		margin-left: 0 !important;
 	}
 
+	footer.js-footer .js-accordion-private-toggle-mobile > :empty {
+		display: none !important;
+	}
+
 	footer.js-footer .col-md.py-3,
 	footer.js-footer [class*="col-"]:has(a.social-icon) {
 		text-align: left !important;
+		justify-content: flex-start !important;
 	}
 }
