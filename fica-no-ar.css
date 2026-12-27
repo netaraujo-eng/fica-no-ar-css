@@ -1633,3 +1633,14 @@ footer.js-footer .js-accordion-private-content a:not([href^="mailto:"]):not([hre
 footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="wa.me"]):not([href*="whatsapp"])::first-letter {
 	text-transform: uppercase !important;
 }
+/* Substitui o card generico do Instagram pela logo oficial da loja */
+.instafeed-user, .instafeed-title, .instafeed-profile {
+	background: #14171a url("logo-insta.jpg") center / contain no-repeat !important;
+	border: 1px solid #c9a36a !important;
+	border-radius: 12px !important;
+	color: transparent !important;
+}
+
+.instafeed-user *, .instafeed-title *, .instafeed-profile * {
+	opacity: 0 !important;
+}
