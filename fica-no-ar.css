@@ -1635,7 +1635,7 @@ footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="
 }
 /* Substitui o card generico do Instagram pela logo oficial da loja */
 .instafeed-user, .instafeed-title, .instafeed-profile {
-	background: #14171a url("logo-insta.jpg") center / contain no-repeat !important;
+	background: #14171a url("logo-insta.png") center / contain no-repeat !important;
 	border: 1px solid #c9a36a !important;
 	border-radius: 12px !important;
 	color: transparent !important;
