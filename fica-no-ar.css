@@ -1644,3 +1644,10 @@ footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="
 .instafeed-user *, .instafeed-title *, .instafeed-profile * {
 	opacity: 0 !important;
 }
+/* Corrige o texto invisivel do botao Checkout Expresso (Comprar com Nuvem) */
+#modal-cart [data-testid="express-checkout-panel-button"],
+#modal-cart [data-testid="express-checkout-panel-button"] span,
+.js-ajax-cart-panel [data-testid="express-checkout-panel-button"],
+.js-ajax-cart-panel [data-testid="express-checkout-panel-button"] span {
+	color: #14171a !important;
+}
