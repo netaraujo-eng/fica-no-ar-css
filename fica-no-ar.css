@@ -1651,3 +1651,8 @@ footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="
 .js-ajax-cart-panel [data-testid="express-checkout-panel-button"] span {
 	color: #14171a !important;
 }
+/* Oculta o botao de Checkout Expresso e o divisor "OU" no carrinho */
+#modal-cart [id^="wallet-express-checkout-panel"],
+.js-ajax-cart-panel [id^="wallet-express-checkout-panel"] {
+	display: none !important;
+}
