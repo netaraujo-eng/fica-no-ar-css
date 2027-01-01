@@ -1656,3 +1656,32 @@ footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="
 .js-ajax-cart-panel [id^="wallet-express-checkout-panel"] {
 	display: none !important;
 }
+/* Corrige o valor do frete invisivel nos cards brancos do celular + titulo "Envio a domicilio" */
+@media (max-width: 768px) {
+	#modal-cart .js-shipping-calculator-response h4,
+	#modal-cart .js-shipping-calculator-response h5,
+	#modal-cart .js-shipping-calculator-response h6,
+	#modal-cart .js-shipping-calculator-response .font-small,
+	.js-ajax-cart-panel .js-shipping-calculator-response h4,
+	.js-ajax-cart-panel .js-shipping-calculator-response h5,
+	.js-ajax-cart-panel .js-shipping-calculator-response h6 {
+		color: #fbf8f3 !important;
+	}
+
+	#modal-cart .radio-button-item,
+	#modal-cart .radio-button-item span,
+	#modal-cart .radio-button-item strong,
+	#modal-cart .radio-button-item div,
+	#modal-cart .js-shipping-list li,
+	#modal-cart .js-shipping-list li span,
+	#modal-cart .js-shipping-list li strong,
+	#modal-cart .js-shipping-calculator-response label,
+	#modal-cart .js-shipping-calculator-response label span,
+	#modal-cart .js-shipping-calculator-response label strong,
+	.js-ajax-cart-panel .radio-button-item span,
+	.js-ajax-cart-panel .radio-button-item strong,
+	.js-ajax-cart-panel .js-shipping-calculator-response label span,
+	.js-ajax-cart-panel .js-shipping-calculator-response label strong {
+		color: #14171a !important;
+	}
+}
