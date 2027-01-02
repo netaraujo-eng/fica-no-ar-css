@@ -1685,3 +1685,29 @@ footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="
 		color: #14171a !important;
 	}
 }
+/* Corrige cores do frete no celular (titulo claro fora do card + tudo escuro dentro dos cards brancos) */
+@media (max-width: 768px) {
+	#modal-cart .js-shipping-calculator-response *,
+	.js-ajax-cart-panel .js-shipping-calculator-response * {
+		color: #fbf8f3 !important;
+	}
+
+	#modal-cart .js-shipping-calculator-response .radio-button-item,
+	#modal-cart .js-shipping-calculator-response .radio-button-item *,
+	#modal-cart .js-shipping-calculator-response label,
+	#modal-cart .js-shipping-calculator-response label *,
+	#modal-cart .js-shipping-calculator-response li,
+	#modal-cart .js-shipping-calculator-response li *,
+	#modal-cart .js-shipping-calculator-response .alert,
+	#modal-cart .js-shipping-calculator-response .alert *,
+	.js-ajax-cart-panel .js-shipping-calculator-response .radio-button-item,
+	.js-ajax-cart-panel .js-shipping-calculator-response .radio-button-item *,
+	.js-ajax-cart-panel .js-shipping-calculator-response label,
+	.js-ajax-cart-panel .js-shipping-calculator-response label *,
+	.js-ajax-cart-panel .js-shipping-calculator-response li,
+	.js-ajax-cart-panel .js-shipping-calculator-response li *,
+	.js-ajax-cart-panel .js-shipping-calculator-response .alert,
+	.js-ajax-cart-panel .js-shipping-calculator-response .alert * {
+		color: #14171a !important;
+	}
+}
