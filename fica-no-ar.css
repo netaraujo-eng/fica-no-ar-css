@@ -1711,3 +1711,28 @@ footer.js-footer ul li a:not([href^="mailto:"]):not([href^="tel:"]):not([href*="
 		color: #14171a !important;
 	}
 }
+/* Trava fundo escuro + texto claro no frete e no aviso do carrinho no celular */
+@media (max-width: 768px) {
+	#modal-cart .js-shipping-calculator-response,
+	#modal-cart .js-shipping-calculator-response *,
+	.js-ajax-cart-panel .js-shipping-calculator-response,
+	.js-ajax-cart-panel .js-shipping-calculator-response * {
+		color: #fbf8f3 !important;
+	}
+
+	#modal-cart .js-shipping-calculator-response .radio-button-item,
+	#modal-cart .js-shipping-calculator-response li,
+	.js-ajax-cart-panel .js-shipping-calculator-response .radio-button-item,
+	.js-ajax-cart-panel .js-shipping-calculator-response li {
+		background-color: #14171a !important;
+		border-color: rgba(201, 163, 106, 0.35) !important;
+	}
+
+	#modal-cart .js-shipping-calculator-response .alert,
+	#modal-cart .js-shipping-calculator-response .alert *,
+	.js-ajax-cart-panel .js-shipping-calculator-response .alert,
+	.js-ajax-cart-panel .js-shipping-calculator-response .alert * {
+		background-color: #14171a !important;
+		color: #c9a36a !important;
+	}
+}
